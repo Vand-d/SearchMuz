@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SearchMuz — поиск музыки</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html" aria-label="SearchMuz на главную">Search<span>Muz</span></a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="index.html" class="active">Главная</a>
+      <a href="pages/search.html">Поиск</a>
+      <a href="pages/profile.html">Профиль</a>
+    </nav>
+  </header>
+
+  <main class="hero page-shell">
+    <section class="hero-card" aria-labelledby="hero-title">
+      <p class="eyebrow">Музыкальный поиск без лишнего шума</p>
+      <h1 id="hero-title">Search<span>Muz</span></h1>
+      <p class="hero-text">
+        Ищи треки через iTunes Search API, слушай 30-секундные фрагменты
+        и сохраняй историю запросов и прослушиваний прямо в браузере.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="pages/search.html">Начать поиск</a>
+        <a class="button button-ghost" href="pages/profile.html">Открыть профиль</a>
+      </div>
+    </section>
+
+    <section class="features-grid" aria-label="Возможности SearchMuz">
+      <article class="feature-card">
+        <span class="feature-icon">🎧</span>
+        <h2>Превью треков</h2>
+        <p>Встроенный HTMLAudioElement воспроизводит демо-фрагменты и показывает прогресс.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon">⚡</span>
+        <h2>Быстрый поиск</h2>
+        <p>Запросы уходят напрямую в публичный iTunes Search API без ключей и регистрации.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon">💾</span>
+        <h2>Локальная история</h2>
+        <p>Профиль, история поисков и прослушиваний хранятся в IndexedDB.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>SearchMuz © 2026. Учебный проект на HTML, CSS и JavaScript.</p>
+  </footer>
+</body>
+</html>

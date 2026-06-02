@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поиск — SearchMuz</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/search.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../index.html" aria-label="SearchMuz на главную">Search<span>Muz</span></a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="search.html" class="active">Поиск</a>
+      <a href="profile.html">Профиль</a>
+    </nav>
+  </header>
+
+  <main class="page-shell search-page">
+    <section class="search-panel" aria-labelledby="search-title">
+      <p class="eyebrow">iTunes Search API</p>
+      <h1 id="search-title">Найти музыку</h1>
+      <form class="search-form" id="searchForm">
+        <label class="sr-only" for="searchInput">Введите исполнителя, трек или альбом</label>
+        <input id="searchInput" type="search" placeholder="Например: Daft Punk, rock, jazz" autocomplete="off" required>
+        <button class="button button-primary" type="submit">Найти</button>
+      </form>
+      <button class="button button-ghost random-button" type="button" id="randomQueryButton">Случайный запрос</button>
+    </section>
+
+    <section class="player-panel" aria-label="Текущий плеер">
+      <div class="current-track" id="currentTrack">
+        <p class="muted">Выбери трек, чтобы начать прослушивание.</p>
+      </div>
+      <div class="global-progress" aria-label="Прогресс текущего трека">
+        <span id="globalProgressBar"></span>
+      </div>
+    </section>
+
+    <div class="status-box hidden" id="statusBox" role="status"></div>
+    <div class="loader hidden" id="loader" aria-label="Загрузка результатов"></div>
+
+    <section class="results-grid" id="resultsGrid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <p>История обновляется автоматически и доступна в профиле.</p>
+  </footer>
+
+  <script src="../js/db.js"></script>
+  <script src="../js/api.js"></script>
+  <script src="../js/search.js"></script>
+</body>
+</html>

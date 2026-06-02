@@ -1,0 +1,140 @@
+.profile-page {
+  display: grid;
+  gap: 18px;
+}
+
+.profile-card,
+.history-card {
+  padding: clamp(20px, 5vw, 34px);
+}
+
+.profile-card h1 {
+  font-size: clamp(2rem, 7vw, 4rem);
+}
+
+.profile-form {
+  margin-top: 22px;
+}
+
+.profile-form label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-muted);
+}
+
+.profile-input-row {
+  margin-top: 0;
+}
+
+.profile-input-row input {
+  flex: 1 1 240px;
+}
+
+.save-status {
+  min-height: 22px;
+  margin: 14px 0 0;
+  color: var(--accent-2);
+}
+
+.history-actions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.history-layout {
+  display: grid;
+  gap: 18px;
+}
+
+.history-card h2 {
+  margin: 0 0 18px;
+}
+
+.history-list,
+.listen-list {
+  display: grid;
+  gap: 12px;
+}
+
+.history-link,
+.listen-item {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.055);
+  transition: transform var(--transition), border var(--transition), background var(--transition);
+}
+
+.history-link {
+  display: block;
+  padding: 14px 16px;
+}
+
+.history-link:hover,
+.history-link:focus-visible,
+.listen-item:hover {
+  outline: none;
+  transform: translateY(-2px);
+  border-color: rgba(141, 92, 255, 0.35);
+  background: rgba(255, 255, 255, 0.075);
+}
+
+.history-link strong,
+.history-link span,
+.listen-item strong,
+.listen-item span {
+  display: block;
+}
+
+.history-link span,
+.listen-item span {
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.listen-item {
+  padding: 12px;
+  display: grid;
+  grid-template-columns: 58px 1fr;
+  gap: 12px;
+  align-items: center;
+}
+
+.listen-item img {
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  object-fit: cover;
+  background: var(--surface);
+}
+
+.listen-content {
+  min-width: 0;
+}
+
+.listen-content strong {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.repeat-button {
+  margin-top: 10px;
+  min-height: 36px;
+  padding: 7px 12px;
+}
+
+.empty-state {
+  padding: 20px;
+  color: var(--text-muted);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+@media (min-width: 860px) {
+  .history-layout {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    align-items: start;
+  }
+}

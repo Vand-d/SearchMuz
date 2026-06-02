@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профиль — SearchMuz</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/profile.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../index.html" aria-label="SearchMuz на главную">Search<span>Muz</span></a>
+    <nav class="main-nav" aria-label="Основная навигация">
+      <a href="../index.html">Главная</a>
+      <a href="search.html">Поиск</a>
+      <a href="profile.html" class="active">Профиль</a>
+    </nav>
+  </header>
+
+  <main class="page-shell profile-page">
+    <section class="profile-card" aria-labelledby="profile-title">
+      <div>
+        <p class="eyebrow">Локальный профиль</p>
+        <h1 id="profile-title">Профиль слушателя</h1>
+      </div>
+      <form class="profile-form" id="profileForm">
+        <label for="userNameInput">Имя пользователя</label>
+        <div class="profile-input-row">
+          <input id="userNameInput" type="text" maxlength="40" placeholder="Гость">
+          <button class="button button-primary" type="submit">Сохранить</button>
+        </div>
+      </form>
+      <p class="save-status" id="saveStatus" aria-live="polite"></p>
+    </section>
+
+    <div class="history-actions">
+      <button class="button button-danger" id="clearHistoryButton" type="button">Очистить историю</button>
+    </div>
+
+    <section class="history-layout">
+      <article class="history-card">
+        <h2>История запросов</h2>
+        <div class="history-list" id="searchHistoryList"></div>
+      </article>
+
+      <article class="history-card">
+        <h2>Прослушанные треки</h2>
+        <div class="listen-list" id="listenHistoryList"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Данные хранятся только в браузере через IndexedDB.</p>
+  </footer>
+
+  <script src="../js/db.js"></script>
+  <script src="../js/profile.js"></script>
+</body>
+</html>
